@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Travelers is one of the largest property casualty insurance companies in the United States and a Fortune 500 company. Through their developer portal, Travelers provides APIs for business insurance claim reporting, commercial quoting, and policy management to enable agents, brokers, and partners to programmatically manage insurance workflows.
+Travelers is a leading U.S. property‑casualty insurer and a Fortune 500 company offering a broad portfolio of personal and commercial insurance solutions.  Its developer portal exposes APIs that let agents, brokers, and partners programmatically submit and track business insurance claims, retrieve policy details, and generate commercial insurance quotes.  The APIs support integration with agency management systems, underwriting platforms, and partner services, enabling automated insurance workflows across multiple lines of business.
 
 **Areas:** Insurance · Property and Casualty · Commercial Insurance · Claims · Fintech · Fortune 500 · Agency Distribution · Auto Insurance · Bond and Specialty · Business Insurance · Cyber Insurance · Dow Jones Industrial Average
 
